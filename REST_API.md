@@ -61,11 +61,13 @@ data说明：
 
 请求参数:
 
+
 参数名称 | 是否必填|数据类型|描述|取值范围
 ---|--- | --- | --- |---
 tradePairName |是|Stirng|交易对名字|BTC/USDT、ETH/USDT、ATT/USDT
 
 返回参数：
+
 参数名称 | 是否必填|数据类型|描述|取值范围
 ---|--- | --- | --- |---
 result | 是 |boolean|请求处理结果|true/ false
@@ -143,6 +145,7 @@ data说明：
 **最新成交记录**
 
 请求参数：
+
 参数名称 | 是否必填|数据类型|描述|取值范围
 ---|--- | --- | --- |---
 tradePairName |是|Stirng|交易对名字|BTC/USDT、ETH/USDT、ATT/USDT
@@ -150,6 +153,7 @@ tradePairName |是|Stirng|交易对名字|BTC/USDT、ETH/USDT、ATT/USDT
  length|是  |number|请求数据条数|
 
 返回参数：
+
 参数名称 | 是否必填|数据类型|描述|取值范围
 ---|--- | --- | --- |---
 tradePairName | 是 |boolean|交易对明|true/ false
