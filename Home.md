@@ -8,8 +8,8 @@
 市场行情| /tradeFloat | get  |  24H交易情况|否
 市场行情| /handicapPrice | post |盘口信息|否 
 市场行情| /allTradeLogs | post |最新成交记录|否 
-市场行情|  | post |下单|是 
-市场行情|  | post |撤单|是 
+市场行情| /order/create | post |下单|是 
+市场行情| /order/cancel | post |撤单|是 
 市场行情|  | post |当前委托|是 
 市场行情|  | post |历史委托|是 
 
@@ -247,6 +247,43 @@ data说明：
 >             "createTime":1532272676
 >         }
 >     ]
+
+**下单**
+
+请求参数：
+
+参数名称 | 是否必填|数据类型|描述|取值范围
+---|--- | --- | --- |---
+tradePairName |是|Stirng|交易对名字|BTC/USDT、ETH/USDT、ATT/USDT
+ price|是  |number|委托单价|
+ number|是  |number|委托数量|
+ tradetype|是  |String|交易类型|B:买入，S：卖出
+ 
+
+返回参数：
+
+参数名称 | 是否必填|数据类型|描述|取值范围
+---|--- | --- | --- |---
+result | 是 |boolean|交易对明|true/ false
+message |是  |String|错误提示|
+
+**撤单**
+
+请求参数：
+
+参数名称 | 是否必填|数据类型|描述|取值范围
+---|--- | --- | --- |---
+tradePairName |是|Stirng|交易对名字|BTC/USDT、ETH/USDT、ATT/USDT
+ tradeId|是  |number|交易id|
+
+ 
+
+返回参数：
+
+参数名称 | 是否必填|数据类型|描述|取值范围
+---|--- | --- | --- |---
+result | 是 |boolean|交易对明|true/ false
+message |是  |String|错误提示|
 
 
 
