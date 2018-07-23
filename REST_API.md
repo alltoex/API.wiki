@@ -26,6 +26,7 @@
 result | 是 |boolean|请求处理结果|true/ false
 message |否  |String|错误提示|
 data |是  |array|返回数据|
+
 data说明：
 
 >       data: [ {
