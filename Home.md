@@ -34,6 +34,13 @@ sign| Y|String|加密生成的字符串
 
 4、sign=BASE64(HmacSHA256(排序后字符+secretKey))
 
+**接口地址：**
+
+TEST：https://api.toall-ex.com:8181/
+
+PROD:https://api.alltoex.com/
+
+
 **接口列表**
 
 接口数据类型 | 请求方法 | 类型 | 描述 |是否需要验签  
